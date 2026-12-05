@@ -203,6 +203,10 @@ h2 {
   margin-left: -3em;
 }
 
+.list-item.misc {
+  line-height: 1.5em;
+}
+
 /**************************************************/
 /* Gallery of 3 preview videos. */
 
